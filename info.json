@@ -1,0 +1,19 @@
+{
+  "built": 1797956489,
+  "sources": [
+    "nro.txt",
+    "geofeeds.csv",
+    "apple.csv",
+    "gcloud.csv",
+    "gcorp.csv",
+    "starlink.csv",
+    "aws.csv",
+    "digitalocean.csv",
+    "linode.csv",
+    "vultr.csv"
+  ],
+  "ranges": {
+    "4": 222909,
+    "6": 215631
+  }
+}
